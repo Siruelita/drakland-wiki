@@ -6,7 +6,7 @@
 
 # 🌌 Bienvenidos a Drakland
 
-*Este es el punto de entrada a los mundos, personajes e historias de la campaña.*
+*Este es el punto de entrada a los mundos, personajes e historias de la campaña*
 
 ---
 
