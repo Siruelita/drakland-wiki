@@ -12,10 +12,10 @@
 ## 🗺️ Explorar la isla
 
 > [!nav]
-> - [[Reino del Fuego\|🔥 Reino del Fuego]]
-> - [[Reino del Agua\|🌊 Reino del Agua]]
-> - [[Tribu de Tierra\|🪨 Tribu de Tierra]]
-> - [[Reino del Aire\|🌬️ Reino del Aire]]
+> - 🔥 Reino del Fuego *(pendiente)*
+> - 🌊 Reino del Agua *(pendiente)*
+> - 🪨 Tribu de Tierra *(pendiente)*
+> - 🌬️ Reino del Aire *(pendiente)*
 
 ---
 
@@ -23,8 +23,8 @@
 
 > [!nav]
 > - [[03 - Mundos/Mundo - Drakland/00 - indices/Panteón de Isla Drak\|✨ Panteón]]
-> - [[Naturaleza - Isla Drak\|🌿 Naturaleza]]
-> - [[Mapas - Isla Drak\|🗺️ Mapas]]
+> - 🌿 Naturaleza *(pendiente)*
+> - 🗺️ Mapas *(pendiente)*
 
 ---
 

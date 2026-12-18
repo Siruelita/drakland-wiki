@@ -19,7 +19,7 @@
 
 La Resistencia de Rodam está formada por supervivientes que huyeron después del resurgimiento de Tiamat.
 
-Cuando Tiamat surgió del cuerpo de [[Alice\|Alice]], emperatriz de Rodam y responsable de unificar sus antiguos reinos, su corrupción se extendió sobre gran parte de los seres vivos del continente, transformando a muchos de ellos en dragones.
+Cuando Tiamat surgió del cuerpo de Alice, emperatriz de Rodam y responsable de unificar sus antiguos reinos, su corrupción se extendió sobre gran parte de los seres vivos del continente, transformando a muchos de ellos en dragones.
 
 Numerosos supervivientes huyeron en dirección a la costa con la esperanza de escapar hacia la [[03 - Mundos/Mundo - Drakland/01 - Geografía/Isla drak/Isla Drak\|Isla Drak]].
 
@@ -34,7 +34,7 @@ Para ello esperan que [[03 - Mundos/Mundo - Drakland/02 - Personajes/Brigid\|Bri
 ## 👥 Miembros importantes
 
 - [[03 - Mundos/Mundo - Drakland/02 - Personajes/Brigid\|Brigid]]
-- [[02 - La Mazmorra/Personajes/Boltarn\|Boltarn]]
+- [[05 - Jugadores/02 - Personajes jugables/Boltarn\|Boltarn]]
 - Habitantes de [[03 - Mundos/Mundo - Drakland/01 - Geografía/Rodam/Valebruma\|Valebruma]]
 
 ## 🐉 El Jinete
@@ -49,9 +49,11 @@ Su verdadera identidad es [[03 - Mundos/Mundo - Drakland/02 - Personajes/John Br
 
 La aparente protección de [[03 - Mundos/Mundo - Drakland/01 - Geografía/Rodam/Valebruma\|Valebruma]] forma parte de un bucle temporal de una semana.
 
-El domo que cubre el pueblo utiliza un artefacto perteneciente a [[Cronos\|Cronos]], dios del tiempo proveniente de otro mundo.
+El domo que cubre el pueblo utiliza un artefacto perteneciente a Cronos, dios del tiempo proveniente de otro mundo.
 
-El dispositivo mantiene activo el ciclo utilizando la divinidad extraída de [[03 - Mundos/Mundo - Drakland/04 - Panteon/Noctis\|Noctis]], quien permanece prisionero bajo uno de los edificios del asentamiento.
+*Fichas pendientes de Alice y Cronos.*
+
+El dispositivo mantiene activo el ciclo utilizando la divinidad extraída de [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Noctis\|Noctis]], quien permanece prisionero bajo uno de los edificios del asentamiento.
 
 Al final de cada ciclo, [[03 - Mundos/Mundo - Drakland/02 - Personajes/John Brown\|John Brown]] aparece acompañado por un grupo de dragones y ataca Valebruma.
 

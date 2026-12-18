@@ -14,32 +14,32 @@
 
 ## 🔥🌊🌬️🪨 Los dioses de Isla Drak
 
-> [!nav] Explorar el Panteón
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Rengaka\|🔥 Rengaka — Fuego]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Ophira\|🌊 Ophira — Agua]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Vayu\|🌬️ Vayu — Aire]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Grom\|🔨 Grom — Forja]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Clara\|☀️ Clara — Luz]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Karoth\|🌑 Karoth — Oscuridad]]
-> - [[03 - Mundos/Mundo - Drakland/04 - Panteon/Bahamut\|🐉 Bahamut — Dragones]]
+> [!nav|titulo] Explorar el Panteón
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Rengaka\|🔥 Rengaka — Fuego]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Ophira\|🌊 Ophira — Agua]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Vayu\|🌬️ Vayu — Aire]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Grom\|🔨 Grom — Forja]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Clara\|☀️ Clara — Luz]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Karoth\|🌑 Karoth — Oscuridad]]
+> - [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Bahamut\|🐉 Bahamut — Dragones]]
 
 ---
 
 ## 🪨 Antigua deidad de la Tierra
 
-[[03 - Mundos/Mundo - Drakland/04 - Panteon/Gorath\|Gorath]] fue la antigua deidad vinculada a la Tierra.
+[[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Gorath\|Gorath]] fue la antigua deidad vinculada a la Tierra.
 
-Tras su muerte, su lugar fue ocupado por [[03 - Mundos/Mundo - Drakland/04 - Panteon/Grom\|Grom]], dios herrero.
+Tras su muerte, su lugar fue ocupado por [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Grom\|Grom]], dios herrero.
 
 ## 🌑 Karoth
 
-[[03 - Mundos/Mundo - Drakland/04 - Panteon/Karoth\|Karoth]], deidad de la Oscuridad, está muerto.
+[[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Karoth\|Karoth]], deidad de la Oscuridad, está muerto.
 
-Su historia permanece estrechamente ligada a la de [[03 - Mundos/Mundo - Drakland/04 - Panteon/Clara\|Clara]], actual representante de la Luz.
+Su historia permanece estrechamente ligada a la de [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Clara\|Clara]], actual representante de la Luz.
 
 ## 🐉 Bahamut
 
-[[03 - Mundos/Mundo - Drakland/04 - Panteon/Bahamut\|Bahamut]] ocupa un lugar particular dentro  la historia de Isla Drak.
+[[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Bahamut\|Bahamut]] ocupa un lugar particular dentro  la historia de Isla Drak.
 
 Su figura está profundamente vinculada al antiguo legado dracónico de la isla.
 

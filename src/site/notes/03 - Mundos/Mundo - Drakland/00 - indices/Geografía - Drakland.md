@@ -8,7 +8,7 @@
 > [!info] Explorar Drakland
 > El mundo de Drakland está compuesto por el continente de Rodam y la Isla Drak.
 
-> [!nav] Explorar la geografía
+> [!nav|titulo] Explorar la geografía
 > - [[03 - Mundos/Mundo - Drakland/01 - Geografía/Rodam/Rodam\|🌎 Continente de Rodam]]
 > - [[03 - Mundos/Mundo - Drakland/01 - Geografía/Isla drak/Isla Drak\|🏝️ Isla Drak]]
-> - [[Mapas - Drakland\|🗺️ Mapas del mundo]]
+> - 🗺️ Mapas del mundo *(pendiente)*

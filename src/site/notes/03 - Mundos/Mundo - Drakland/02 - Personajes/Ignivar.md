@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/ignivar/","contentClasses":"ficha-personaje faccion-fuego","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"16","genero":"Masculino","ocupacion":"Principe","facciones":"Reino del Fuego","ubicacion":"Isla Drak","estado":"Vivo","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-fuego"]}}
+{"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/ignivar/","contentClasses":"ficha-personaje faccion-fuego","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"16","genero":"Masculino","ocupacion":"Principe","facciones":["Reino del Fuego"],"ubicacion":"Sylvania","estado":"Vivo","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-fuego"]}}
 ---
 
 
-![Ignirvar pyraeth.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/Ignirvar%20pyraeth.png)
+![[Ignirvar pyraeth.png]]
 
 # Ignivar
 
@@ -15,7 +15,7 @@ Amado por la diosa
 > **Género:** Masculino  
 > **Ocupación:** Principe  
 > **Origen:** Isla Drak  
-> **Ubicación:** Isla Drak  
+> **Ubicación:** Sylvania  
 > **Estado:** Vivo
 
 ## Descripción
@@ -35,5 +35,3 @@ Amado por la diosa
 ### Familia
 
 ## Facciones
-
-## Notas del DM

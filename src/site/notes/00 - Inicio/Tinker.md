@@ -3,21 +3,18 @@
 ---
 
 
-## ❧ Tierras de Tinker
-
-
 # ❦ Tinker ❦
 
 > [!tinker-nav] Tierras de Tinker
-> - [[Ciudades - Tinker\|Ciudades]]
-> - [[NPCs - Tinker\|NPCs]]
-> - [[03 - Mundos/Mundo - Drakland/00 - indices/Jugadores/Jugadores - Drakland\|Jugadores]]
+> - [[03 - Mundos/Mundo - Tinker/00 - indices/Ciudades - Tinker\|Ciudades]]
+> - NPCs *(pendiente)*
+> - [[05 - Jugadores/00 - Índices/Jugadores\|Jugadores]]
 
 > [!tinker-nav] Cartografía
-> - [[Mapas\|Mapas]]
+> - Mapas *(pendiente)*
 
 > [!tinker-nav] Biblioteca del viajero
-> - [[Objetos - Drakland\|Objetos]]
-> - [[03 - Mundos/Mundo - Drakland/00 - indices/Hechizos/Hechizos - Drakland\|Hechizos]]
-> - [[Estados - Drakland\|Estados]]
-> - [[Reglas rápidas - Drakland\|Reglas rápidas]]
+> - Objetos *(pendiente)*
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Hechizos\|Hechizos]]
+> - Estados *(pendiente)*
+> - [[06 - Reglas/00 - Índices/Reglas rápidas\|Reglas rápidas]]

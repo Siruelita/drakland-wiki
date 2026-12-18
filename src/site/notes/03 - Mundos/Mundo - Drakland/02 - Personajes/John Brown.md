@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/john-brown/","contentClasses":"ficha-personaje faccion-tiamat","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"Desconocido","genero":"Masculino","ocupacion":"Mago","facciones":["Seguidores de Tiamat"],"ubicacion":"Valebruma","estado":"Muerto","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-tiamat"]}}
 ---
 
-![John Brown.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/John%20Brown.png)
+![[John Brown.png]]
 # 🐉 John Brown
 
 *Poderoso mago de la Isla Drak.*
@@ -21,7 +21,7 @@
 
 John Brown es un poderoso mago proveniente de la [[03 - Mundos/Mundo - Drakland/01 - Geografía/Isla drak/Isla Drak\|Isla Drak]].
 
-Durante mucho tiempo fue considerado aliado de [[03 - Mundos/Mundo - Drakland/04 - Panteon/Rengaka\|Rengaka]] y fiel a los Reyes del Fuego de la Capital del Fuego.
+Durante mucho tiempo fue considerado aliado de [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Rengaka\|Rengaka]] y fiel a los Reyes del Fuego de la Capital del Fuego.
 
 Sin embargo, su verdadera lealtad pertenece a **Tiamat**.
 
@@ -46,7 +46,7 @@ El ciclo tiene una duración de una semana y está vinculado al domo que rodea e
 
 John Brown es uno de sus seguidores.
 
-### 🔥 [[03 - Mundos/Mundo - Drakland/04 - Panteon/Rengaka\|Rengaka]]
+### 🔥 [[03 - Mundos/Mundo - Drakland/04 - Panteón y religiones/Rengaka\|Rengaka]]
 
 Fue considerado durante mucho tiempo uno de sus aliados.
 
@@ -57,5 +57,3 @@ Era conocido públicamente como un hombre fiel a los gobernantes de la Capital d
 ## 🏴 Facciones
 
 - Seguidores de Tiamat
-
-## 📝 Notas del DM

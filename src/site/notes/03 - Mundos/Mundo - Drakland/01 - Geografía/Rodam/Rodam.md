@@ -23,7 +23,7 @@
 Durante un one-shot, los jugadores pudieron conocer Rodam tal como era aproximadamente **1000 años atrás**, antes de la llegada de Tiamat.
 
 > [!nav]
-> - [[Rodam - Hace 1000 años\|⏳ Rodam hace 1000 años]]
+> - ⏳ Rodam hace 1000 años *(pendiente)*
 
 
 [[03 - Mundos/Mundo - Drakland/00 - indices/Drakland - Portal\|← Volver a Drakland]]
