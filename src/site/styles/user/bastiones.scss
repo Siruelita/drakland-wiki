@@ -1,0 +1,149 @@
+// Bastiones comparte la clase reglas-rapidas con otros índices de la wiki.
+main.reglas-rapidas:has(> h1:is(#bastiones, #instalaciones-basicas, #instalaciones-especiales)) {
+  --rr-fondo: #131e28;
+  --rr-dorado: #dfcfac;
+  --rr-acento: #bca77e;
+  --rr-texto: #d5dce2;
+  --rr-borde: #40535f;
+  --link-color: var(--rr-dorado);
+  --link-color-hover: #fff;
+  --text-normal: var(--rr-texto);
+
+  box-sizing: border-box;
+  max-width: 900px !important;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  color: var(--rr-texto);
+  background: radial-gradient(ellipse 100% 52rem at top, #233747, var(--rr-fondo) 65%, #101923);
+  overflow-wrap: anywhere;
+
+  h1, h2, h3, .callout-title {
+    font-family: Georgia, serif;
+    color: var(--rr-dorado);
+    line-height: 1.25;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    text-wrap: balance;
+  }
+
+  h1 + p {
+    text-align: center;
+  }
+
+  h2, h3 {
+    scroll-margin-top: 5rem;
+  }
+
+  h2 {
+    border-bottom: 1px solid var(--rr-borde);
+    margin-top: 2.2rem;
+    padding-bottom: 0.75rem;
+    font-size: 1.6rem;
+  }
+
+  h3, li::marker {
+    color: var(--rr-acento);
+  }
+
+  p {
+    line-height: 1.8;
+  }
+
+  .callout {
+    --callout-color: 190, 169, 126;
+    background: linear-gradient(135deg, #243745, #1b2a35);
+    border: 1px solid var(--rr-borde);
+    border-left: 3px solid var(--rr-acento);
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-block: 12px;
+
+    &:hover {
+      border-color: var(--rr-acento);
+      background: #2a3d4b;
+    }
+  }
+
+  .callout-title {
+    font-size: 1.15rem;
+  }
+
+  .callout-icon {
+    display: none;
+  }
+
+  .callout-content {
+    color: var(--rr-texto);
+    font-size: 0.95rem;
+
+    p {
+      margin: 5px 0;
+    }
+
+    a.internal-link {
+      font-weight: 600;
+    }
+  }
+
+  a.internal-link {
+    color: var(--rr-dorado);
+    text-underline-offset: 0.2em;
+    text-decoration-color: #8d8060;
+
+    &:hover, &:focus-visible {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--rr-dorado);
+      outline-offset: 3px;
+    }
+  }
+
+  hr {
+    border: 0;
+    height: 1px;
+    margin: 2rem auto;
+    background: linear-gradient(90deg, transparent, var(--rr-acento), transparent);
+  }
+
+  // El tema define los encabezados y el espaciado de las tablas como importantes.
+  table {
+    width: 100%;
+    font-variant-numeric: tabular-nums;
+  }
+
+  thead, th {
+    background: #243745 !important;
+    color: var(--rr-dorado) !important;
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      letter-spacing: 0.06em;
+    }
+
+    h1:is(#instalaciones-basicas, #instalaciones-especiales) {
+      font-size: clamp(1.15rem, 6.3vw, 1.8rem);
+      letter-spacing: 0.04em;
+    }
+
+    h1 + p + p a.internal-link {
+      display: inline-block;
+    }
+
+    .callout {
+      padding: 12px;
+    }
+
+    th, td {
+      white-space: normal;
+      padding: 0.55rem 0.45rem !important;
+    }
+  }
+}
