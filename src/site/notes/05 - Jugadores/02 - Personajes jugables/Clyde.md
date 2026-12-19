@@ -4,7 +4,7 @@
 
 > [!portrait-gallery]
 > ![Clyde Noctis.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/Clyde%20Noctis.jpeg)
-> ![[clyde.png]]
+> ![clyde.png](/img/user/02%20-%20La%20Mazmorra/Recursos/02%20-%20Personajes/PCs/clyde.png)
 > ![clyde despertado.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/clyde%20despertado.jpeg)
 > ![clyde descansando.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/clyde%20descansando.jpeg)
 
