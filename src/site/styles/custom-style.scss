@@ -715,24 +715,39 @@ table td {
 }
 
 
-/* Caja de información */
-
+/* La ficha aporta los valores por defecto. Las facciones definen sus colores. */
 .ficha-personaje
 .callout[data-callout="character"] {
+    width: 100% !important;
+    max-width: 760px !important;
+
+    box-sizing: border-box !important;
+
+    margin: 18px auto 34px auto !important;
+    padding: 16px 20px !important;
+
+    border-radius: 14px !important;
+
     background:
         linear-gradient(
             135deg,
-            rgba(28, 45, 58, 0.94),
-            rgba(23, 34, 43, 0.97)
+            rgba(31, 48, 60, 0.90),
+            rgba(25, 31, 38, 0.95)
         ) !important;
 
     border:
-        1px solid rgba(100, 170, 205, 0.28) !important;
+        1px solid rgba(105, 170, 215, 0.24) !important;
 
     border-left:
-        4px solid #65b8df !important;
+        4px solid #65afe3 !important;
 
-    border-radius: 15px !important;
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.18) !important;
+}
+
+.ficha-personaje :where(.callout[data-callout="character"]) .callout-title {
+    color: #8dcaff !important;
+    font-weight: 700 !important;
 }
 
 
@@ -2379,43 +2394,6 @@ body.ficha-dios
     text-shadow:
         0 2px 5px rgba(0, 0, 0, 0.35) !important;
 }
-
-.ficha-personaje
-.callout[data-callout="character"] {
-    width: 100% !important;
-    max-width: 760px !important;
-
-    box-sizing: border-box !important;
-
-    margin: 18px auto 34px auto !important;
-    padding: 16px 20px !important;
-
-    border-radius: 14px !important;
-
-    background:
-        linear-gradient(
-            135deg,
-            rgba(31, 48, 60, 0.90),
-            rgba(25, 31, 38, 0.95)
-        ) !important;
-
-    border:
-        1px solid rgba(105, 170, 215, 0.24) !important;
-
-    border-left:
-        4px solid #65afe3 !important;
-
-    box-shadow:
-        0 6px 18px rgba(0, 0, 0, 0.18) !important;
-}
-
-.ficha-personaje
-.callout[data-callout="character"]
-.callout-title {
-    color: #8dcaff !important;
-    font-weight: 700 !important;
-}
-
 
 /* Noctis */
 .ficha-personaje.faccion-noctis,
