@@ -273,6 +273,16 @@ a {
 }
 
 
+/* En el inicio el fondo cubre la página y la columna conserva su ancho de lectura. */
+html:has(main.portada-mundo:not(.portal-drakland)) {
+    background: #0d131a linear-gradient(#10171f, #0d131a) no-repeat;
+
+    body,
+    main.portada-mundo {
+        background: transparent !important;
+    }
+}
+
 /* Imagen de portada */
 
 .portada-mundo img {
@@ -291,6 +301,14 @@ a {
 
     box-shadow:
         0 14px 36px rgba(0, 0, 0, 0.38) !important;
+}
+
+/* El emblema cuadrado se muestra completo, también en pantallas angostas. */
+.portada-mundo img:is([alt="logo-drakland.png" i], [src$="/logo-drakland.png" i]) {
+    width: min(100%, 24rem) !important;
+    height: auto !important;
+    object-fit: contain !important;
+    box-shadow: none !important;
 }
 
 
