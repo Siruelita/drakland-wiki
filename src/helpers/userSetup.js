@@ -1,5 +1,6 @@
 const path = require("node:path");
 const { globSync } = require("glob");
+const { buildWiki, tidyNavigation } = require("./wiki");
 
 function userMarkdownSetup(md) {
   // Digital Garden a veces deja ![[retrato.png]] sin convertir al publicar.
@@ -36,6 +37,8 @@ function userMarkdownSetup(md) {
 function userEleventySetup(eleventyConfig) {
   // Evita cargar el visor al pasar el cursor por los enlaces de la wiki.
   eleventyConfig.addGlobalData("dgLinkPreview", false);
+  eleventyConfig.addCollection("wiki", api => buildWiki(api.getFilteredByTag("note")));
+  eleventyConfig.addTransform("wiki-navigation", tidyNavigation);
 }
 exports.userMarkdownSetup = userMarkdownSetup;
 exports.userEleventySetup = userEleventySetup;

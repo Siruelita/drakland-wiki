@@ -1,0 +1,13 @@
+{% set sections = collections.wiki.related[page.url] %}
+{% if sections %}
+<nav class="wiki-related" aria-label="Más en esta sección">
+    {% for section in sections %}
+        {% if section.links.length %}
+            {% if section.title %}<h2 {% if section.id %}id="{{section.id}}"{% endif %}>{{ section.title | escape }}</h2>{% endif %}
+            <div class="wiki-chips">
+                {% for link in section.links %}<a href="{{link.url | escape}}">{{link.label | escape}}</a>{% endfor %}
+            </div>
+        {% endif %}
+    {% endfor %}
+</nav>
+{% endif %}

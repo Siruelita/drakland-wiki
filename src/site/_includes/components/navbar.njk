@@ -1,19 +1,38 @@
 {%if settings.dgHomeLink === true%}
-    <nav class="navbar">
-        <div class="navbar-inner">
-            <a href="/" style="text-decoration: none;">
-                {% if meta.siteLogoPath %}
-                    <img class="site-logo" src="{{meta.siteLogoPath}}" alt="{{meta.siteName}}">
-                {% else %}
-                    <h1 style="margin: 15px !important;">{{meta.siteName}}</h1>
-                {% endif %}
+    <nav class="navbar wiki-nav" aria-label="Principal">
+        <div class="wiki-bar">
+            <a class="wiki-brand" href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>
+                {% if meta.siteLogoPath %}<img src="{{ meta.siteLogoPath | escape }}" alt="">{% endif %}
+                Inicio
             </a>
-        </div>
-        <div class="navbar-actions">
-            {% set slotName = "navbar.actions" %}{% include "components/pluginSlot.njk" %}
-            {% include "components/pagePanelButton.njk" %}
+            <button class="wiki-menu-button" type="button" aria-controls="wiki-sections" aria-expanded="false">
+                <span aria-hidden="true"></span> Menú
+            </button>
+            <div class="wiki-sections" id="wiki-sections">
+                <button class="wiki-close" type="button">Cerrar <span aria-hidden="true">×</span></button>
+                {% for item in collections.wiki.menu %}
+                    {% if item.entries %}
+                        <details name="wiki-menu">
+                            <summary>{{ item.label | escape }}</summary>
+                            <div class="wiki-popup">
+                                {% for link in item.entries %}
+                                    <a href="{{link.url | escape}}" {% if page.url == link.url %}aria-current="page"{% endif %}>{{link.label | escape}}</a>
+                                {% endfor %}
+                            </div>
+                        </details>
+                    {% else %}
+                        <a href="{{item.url | escape}}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{item.label | escape}}</a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+            <div class="wiki-shade" hidden></div>
+            <div class="navbar-actions">
+                {% set slotName = "navbar.actions" %}{% include "components/pluginSlot.njk" %}
+                {% include "components/pagePanelButton.njk" %}
+            </div>
         </div>
     </nav>
+    <script src="/scripts/wiki-nav.js?v={{meta.buildDate|isoDate}}" defer></script>
     {%else%}
     <div class="empty-navbar" >
         {% set slotName = "navbar.actions" %}{% include "components/pluginSlot.njk" %}

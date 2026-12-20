@@ -1,0 +1,31 @@
+---
+layout: layouts/note.njk
+title: Personajes
+permalink: /personajes/
+contentClasses: wiki-hub
+settings:
+  dgHomeLink: true
+  dgEnableSearch: true
+---
+{% set guide = collections.wiki %}
+<h1>Personajes</h1>
+<nav class="wiki-chips" aria-label="Grupos de personajes">
+    {% for group in guide.groups %}
+        <a href="#{{group.id}}">{{group.title}} · {{group.entries.length}}</a>
+    {% endfor %}
+</nav>
+{% for group in guide.groups %}
+<section aria-labelledby="{{group.id}}">
+    <h2 id="{{group.id}}">{{group.title}}</h2>
+    {% if group.id == "npcs" and guide.npcs %}<p><a href="{{guide.npcs.url | escape}}">Consultar la tabla de NPCs de Drakland</a></p>{% endif %}
+    {% if group.id == "dioses" and guide.pantheon %}<p><a href="{{guide.pantheon.url | escape}}">{{ guide.pantheon.label | escape }}</a></p>{% endif %}
+    <ul class="wiki-roster">
+        {% for entry in group.entries %}
+            <li><a href="{{entry.url | escape}}">
+                {{entry.label | escape}}
+                {% if entry.meta.jugador %}<small>{{entry.meta.jugador | escape}}</small>{% elif entry.meta.ocupacion %}<small>{{entry.meta.ocupacion | escape}}</small>{% endif %}
+            </a></li>
+        {% endfor %}
+    </ul>
+</section>
+{% endfor %}

@@ -1,0 +1,12 @@
+{% set route = collections.wiki.paths[page.url] %}
+{% if route %}
+<nav class="wiki-path" aria-label="Ruta de navegación"
+    {% if route.spellClass %}data-spell-class="{{route.spellClass | escape}}"{% endif %}
+    {% if route.via and route.via.length %}data-via="{{route.via | jsonify | escape}}"{% endif %}>
+    <ol>
+        {% for link in route.trail %}
+            <li>{% if loop.last %}<span aria-current="page">{{link.label | escape}}</span>{% else %}<a href="{{link.url | escape}}">{{link.label | escape}}</a>{% endif %}</li>
+        {% endfor %}
+    </ol>
+</nav>
+{% endif %}

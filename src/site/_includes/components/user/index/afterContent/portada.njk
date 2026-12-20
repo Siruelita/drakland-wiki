@@ -1,0 +1,22 @@
+{% if page.url == "/" and collections.wiki.worlds.length %}
+<nav class="wiki-home" aria-label="Explorar la campaña">
+    <h2>Mundos</h2>
+    <div class="wiki-worlds">
+        {% for world in collections.wiki.worlds %}
+        <a href="{{world.url | escape}}" class="wiki-card wiki-{{world.icon}}">
+            <i data-lucide="{{world.icon}}" aria-hidden="true"></i>
+            <span><strong>{{world.label}}</strong><small>{{world.description | escape}}</small></span>
+        </a>
+        {% endfor %}
+    </div>
+    <h2>Accesos rápidos</h2>
+    <div class="wiki-shortcuts">
+        {% for link in collections.wiki.shortcuts %}
+        <a href="{{link.url | escape}}" class="wiki-card">
+            <i data-lucide="{{link.icon}}" aria-hidden="true"></i>
+            <span><strong>{{link.label}}</strong><small>{{ link.description | escape }}</small></span>
+        </a>
+        {% endfor %}
+    </div>
+</nav>
+{% endif %}
