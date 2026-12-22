@@ -15,6 +15,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3, 4, 6, 7, 8 y 9.*
@@ -90,6 +91,43 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Silencio\|Silencio]]                                 | Ilusión       | 1 acción           | 120 pies | Concentración, hasta 10 minutos |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Vinculo protector\|Vínculo protector]]               | Abjuración    | 1 acción           | Toque    | 1 hora                          |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Zona de verdad\|Zona de verdad]]                     | Encantamiento | 1 acción           | 60 pies  | 10 minutos                      |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Clérigo#Clérigo\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                                | Escuela       | Lanzamiento        | Alcance                     | Duración                        |
+| ------------------------------------------------------------------------------------------------------ | ------------- | ------------------ | --------------------------- | ------------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Amigos instantaneos\|Amigos instantáneos]]                 | Encantamiento | 1 acción           | 30 pies                     | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Animar a los muertos\|Animar a los muertos]]               | Nigromancia   | 1 minuto           | 10 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Aura de vitalidad\|Aura de vitalidad]]                     | Evocación     | 1 acción           | Personal (radio de 30 pies) | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Caminar sobre el agua\|Caminar sobre el agua]]             | Transmutación | 1 acción           | 30 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Circulo magico\|Círculo mágico]]                           | Abjuración    | 1 minuto           | 10 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Clarividencia\|Clarividencia]]                             | Adivinación   | 10 minutos         | 1 milla                     | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Crear comida y agua\|Crear comida y agua]]                 | Conjuración   | 1 acción           | 30 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Discurso motivador\|Discurso motivador]]                   | Encantamiento | 1 minuto           | 60 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Disipar magia\|Disipar magia]]                             | Abjuración    | 1 acción           | 120 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Don de lenguas\|Don de lenguas]]                           | Adivinación   | 1 acción           | Toque                       | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Espiritus guardianes\|Espíritus guardianes]]               | Conjuración   | 1 acción           | Personal (radio de 15 pies) | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fingir muerte\|Fingir muerte]]                             | Nigromancia   | 1 acción           | Toque                       | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fundirse con la piedra\|Fundirse con la piedra]]           | Transmutación | 1 acción           | Toque                       | 8 horas                         |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Glifo custodio\|Glifo custodio]]                           | Abjuración    | 1 hora             | Toque                       | Hasta ser disipado o activado   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Hablar con los muertos\|Hablar con los muertos]]           | Nigromancia   | 1 acción           | 10 pies                     | 10 minutos                      |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Imponer maldicion\|Imponer maldición]]                     | Nigromancia   | 1 acción           | Toque                       | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Incitar codicia\|Incitar codicia]]                         | Encantamiento | 1 acción           | 30 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Levantar maldicion\|Levantar maldición]]                   | Abjuración    | 1 acción           | Toque                       | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Luz del dia\|Luz del día]]                                 | Evocación     | 1 acción           | 60 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Palabra de curacion en masa\|Palabra de curación en masa]] | Evocación     | 1 acción adicional | 60 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Proteccion contra energia\|Protección contra energía]]     | Abjuración    | 1 acción           | Toque                       | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Recado\|Recado]]                                           | Evocación     | 1 acción           | Ilimitado                   | 1 asalto                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Revivir\|Revivir]]                                         | Nigromancia   | 1 acción           | Toque                       | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Señal de esperanza\|Señal de esperanza]]                   | Abjuración    | 1 acción           | 30 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Sudario espiritual\|Sudario espiritual]]                   | Nigromancia   | 1 acción adicional | Personal                    | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Transferencia vital\|Transferencia vital]]                 | Nigromancia   | 1 acción           | 30 pies                     | Instantánea                     |
 
 { .block-language-dataview}
 

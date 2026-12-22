@@ -14,6 +14,7 @@
 > [!nav]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Paladín#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Paladín#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Paladín#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Paladín#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3 y 4.*
@@ -61,6 +62,28 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Proteccion contra veneno\|Protección contra veneno]] | Abjuración    | 1 acción           | Toque    | 1 hora                          |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Restablecimiento menor\|Restablecimiento menor]]     | Abjuración    | 1 acción           | Toque    | Instantáneo                     |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Zona de verdad\|Zona de verdad]]                     | Encantamiento | 1 acción           | 60 pies  | 10 minutos                      |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Paladín#Paladín\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                | Escuela       | Lanzamiento        | Alcance                     | Duración                      |
+| -------------------------------------------------------------------------------------- | ------------- | ------------------ | --------------------------- | ----------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Arma elemental\|Arma elemental]]           | Transmutación | 1 acción           | Toque                       | Concentración, hasta 1 hora   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Aura de vitalidad\|Aura de vitalidad]]     | Evocación     | 1 acción           | Personal (radio de 30 pies) | Concentración, hasta 1 minuto |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Castigo cegador\|Castigo cegador]]         | Evocación     | 1 acción adicional | Personal                    | Concentración, hasta 1 minuto |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Circulo magico\|Círculo mágico]]           | Abjuración    | 1 minuto           | 10 pies                     | 1 hora                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Crear comida y agua\|Crear comida y agua]] | Conjuración   | 1 acción           | 30 pies                     | Instantánea                   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Disipar magia\|Disipar magia]]             | Abjuración    | 1 acción           | 120 pies                    | Instantánea                   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Levantar maldicion\|Levantar maldición]]   | Abjuración    | 1 acción           | Toque                       | Instantánea                   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Luz del dia\|Luz del día]]                 | Evocación     | 1 acción           | 60 pies                     | 1 hora                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Manto del cruzado\|Manto del cruzado]]     | Evocación     | 1 acción           | Personal                    | Hasta 1 minuto                |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Revivir\|Revivir]]                         | Nigromancia   | 1 acción           | Toque                       | Instantánea                   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Sudario espiritual\|Sudario espiritual]]   | Nigromancia   | 1 acción adicional | Personal                    | Concentración, hasta 1 minuto |
 
 { .block-language-dataview}
 

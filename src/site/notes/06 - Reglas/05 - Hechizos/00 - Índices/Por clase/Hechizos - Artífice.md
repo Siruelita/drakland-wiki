@@ -15,6 +15,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3 y 4.*
@@ -86,6 +87,24 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Truco de la cuerda\|Truco de la cuerda]]                 | Transmutación | 1 acción           | Toque    | 1 hora                          |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Ver invisibilidad\|Ver invisibilidad]]                   | Adivinación   | 1 acción           | Personal | 1 hora                          |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Vision en la oscuridad\|Visión en la oscuridad]]         | Transmutación | 1 acción           | Toque    | 8 horas                         |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Artífice#Artífice\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                    | Escuela       | Lanzamiento        | Alcance  | Duración                      |
+| ------------------------------------------------------------------------------------------ | ------------- | ------------------ | -------- | ----------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Acelerar\|Acelerar]]                           | Transmutación | 1 acción           | 30 pies  | Hasta 1 minuto                |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Arma elemental\|Arma elemental]]               | Transmutación | 1 acción           | Toque    | Concentración, hasta 1 hora   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Flechas llameantes\|Flechas llameantes]]       | Transmutación | 1 acción           | Toque    | Concentración, hasta 1 hora   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fortaleza intelectual\|Fortaleza intelectual]] | Abjuración    | 1 acción           | 30 pies  | Concentración, hasta 1 hora   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Siesta\|Siesta]]                               | Encantamiento | 1 acción           | 30 pies  | 10 minutos                    |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Sirviente diminuto\|Sirviente diminuto]]       | Transmutación | 1 minuto           | Toque    | 8 horas                       |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Zancada de ashardalon\|Zancada de Ashardalon]] | Transmutación | 1 acción adicional | Personal | Concentración, hasta 1 minuto |
 
 { .block-language-dataview}
 

@@ -15,6 +15,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3, 4, 6, 7, 8 y 9.*
@@ -147,6 +148,49 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Ver invisibilidad\|Ver invisibilidad]]                                         | Adivinación   | 1 acción           | Personal                    | 1 hora                          |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Viento protector\|Viento protector]]                                           | Evocación     | 1 acción           | Personal (radio de 10 pies) | Concentración, hasta 10 minutos |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Vision en la oscuridad\|Visión en la oscuridad]]                               | Transmutación | 1 acción           | Toque                       | 8 horas                         |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Hechicero#Hechicero\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                                  | Escuela       | Lanzamiento        | Alcance                      | Duración                        |
+| -------------------------------------------------------------------------------------------------------- | ------------- | ------------------ | ---------------------------- | ------------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Acelerar\|Acelerar]]                                         | Transmutación | 1 acción           | 30 pies                      | Hasta 1 minuto                  |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Antagonizar\|Antagonizar]]                                   | Encantamiento | 1 acción           | 30 pies                      | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Bola de fuego\|Bola de fuego]]                               | Evocación     | 1 acción           | 150 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Caminar sobre el agua\|Caminar sobre el agua]]               | Transmutación | 1 acción           | 30 pies                      | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Clarividencia\|Clarividencia]]                               | Adivinación   | 10 minutos         | 1 milla                      | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Contrahechizo\|Contrahechizo]]                               | Abjuración    | 1 reacción         | 60 pies                      | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Desplazamiento\|Desplazamiento]]                             | Transmutación | 1 acción           | Personal                     | 1 minuto                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Disipar magia\|Disipar magia]]                               | Abjuración    | 1 acción           | 120 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Don de lenguas\|Don de lenguas]]                             | Adivinación   | 1 acción           | Toque                        | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Enemigos por doquier\|Enemigos por doquier]]                 | Encantamiento | 1 acción           | 120 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Erupcion terrestre\|Erupción terrestre]]                     | Transmutación | 1 acción           | 120 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Flechas llameantes\|Flechas llameantes]]                     | Transmutación | 1 acción           | Toque                        | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Forma gaseosa\|Forma gaseosa]]                               | Transmutación | 1 acción           | Toque                        | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fortaleza intelectual\|Fortaleza intelectual]]               | Abjuración    | 1 acción           | 30 pies                      | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Imagen mayor\|Imagen mayor]]                                 | Ilusión       | 1 acción           | 120 pies                     | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Incitar codicia\|Incitar codicia]]                           | Encantamiento | 1 acción           | 30 pies                      | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Luz del dia\|Luz del día]]                                   | Evocación     | 1 acción           | 60 pies                      | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Meteoritos diminutos de melf\|Meteoritos diminutos de Melf]] | Evocación     | 1 acción           | Personal                     | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Muro de agua\|Muro de agua]]                                 | Evocación     | 1 acción           | 60 pies                      | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Nube apestosa\|Nube apestosa]]                               | Conjuración   | 1 acción           | 90 pies                      | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Ola de marea\|Ola de marea]]                                 | Conjuración   | 1 acción           | 120 pies                     | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Paso atronador\|Paso atronador]]                             | Conjuración   | 1 acción           | 90 pies                      | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Patron hipnotico\|Patrón hipnótico]]                         | Ilusión       | 1 acción           | 120 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Proteccion contra energia\|Protección contra energía]]       | Abjuración    | 1 acción           | Toque                        | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Ralentizar\|Ralentizar]]                                     | Transmutación | 1 acción           | 120 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Relampago\|Relámpago]]                                       | Evocación     | 1 acción           | Personal (línea de 100 pies) | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Respirar bajo el agua\|Respirar bajo el agua]]               | Transmutación | 1 acción           | 30 pies                      | 24 horas                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Siesta\|Siesta]]                                             | Encantamiento | 1 acción           | 30 pies                      | 10 minutos                      |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Terror\|Terror]]                                             | Ilusión       | 1 acción           | Personal (cono de 30 pies)   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Tormenta de aguanieve\|Tormenta de aguanieve]]               | Conjuración   | 1 acción           | 150 pies                     | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Volar\|Volar]]                                               | Transmutación | 1 acción           | Toque                        | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Zancada de ashardalon\|Zancada de Ashardalon]]               | Transmutación | 1 acción adicional | Personal                     | Concentración, hasta 1 minuto   |
 
 { .block-language-dataview}
 

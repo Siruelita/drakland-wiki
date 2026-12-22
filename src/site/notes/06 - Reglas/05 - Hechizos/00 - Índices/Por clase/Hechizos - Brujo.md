@@ -15,6 +15,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3, 4, 6, 7, 8 y 9.*
@@ -99,6 +100,39 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Rayo debilitador\|Rayo debilitador]]             | Nigromancia   | 1 acción           | 60 pies                    | Concentración, hasta 1 minuto   |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Sugestion\|Sugestión]]                           | Encantamiento | 1 acción           | 30 pies                    | Concentración, hasta 8 horas    |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Trepar cual aracnido\|Trepar cual arácnido]]     | Transmutación | 1 acción           | Toque                      | Concentración, hasta 1 hora     |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Brujo#Brujo\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                                        | Escuela       | Lanzamiento        | Alcance                    | Duración                        |
+| -------------------------------------------------------------------------------------------------------------- | ------------- | ------------------ | -------------------------- | ------------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Antagonizar\|Antagonizar]]                                         | Encantamiento | 1 acción           | 30 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Circulo magico\|Círculo mágico]]                                   | Abjuración    | 1 minuto           | 10 pies                    | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Contrahechizo\|Contrahechizo]]                                     | Abjuración    | 1 reacción         | 60 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Disipar magia\|Disipar magia]]                                     | Abjuración    | 1 acción           | 120 pies                   | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Don de lenguas\|Don de lenguas]]                                   | Adivinación   | 1 acción           | Toque                      | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Enemigos por doquier\|Enemigos por doquier]]                       | Encantamiento | 1 acción           | 120 pies                   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Forma gaseosa\|Forma gaseosa]]                                     | Transmutación | 1 acción           | Toque                      | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fortaleza intelectual\|Fortaleza intelectual]]                     | Abjuración    | 1 acción           | 30 pies                    | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Hambre de hadar\|Hambre de Hadar]]                                 | Conjuración   | 1 acción           | 150 pies                   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Imagen mayor\|Imagen mayor]]                                       | Ilusión       | 1 acción           | 120 pies                   | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Incitar codicia\|Incitar codicia]]                                 | Encantamiento | 1 acción           | 30 pies                    | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Invocar demonios menores\|Invocar demonios menores]]               | Conjuración   | 1 acción           | 60 pies                    | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Invocar engendro de las sombras\|Invocar engendro de las sombras]] | Conjuración   | 1 acción           | 90 pies                    | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Invocar feerico\|Invocar feérico]]                                 | Conjuración   | 1 acción           | 90 pies                    | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Invocar muerto viviente\|Invocar muerto viviente]]                 | Nigromancia   | 1 acción           | 90 pies                    | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Levantar maldicion\|Levantar maldición]]                           | Abjuración    | 1 acción           | Toque                      | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Paso atronador\|Paso atronador]]                                   | Conjuración   | 1 acción           | 90 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Patron hipnotico\|Patrón hipnótico]]                               | Ilusión       | 1 acción           | 120 pies                   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Sudario espiritual\|Sudario espiritual]]                           | Nigromancia   | 1 acción adicional | Personal                   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Terror\|Terror]]                                                   | Ilusión       | 1 acción           | Personal (cono de 30 pies) | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Toque vampirico\|Toque vampírico]]                                 | Nigromancia   | 1 acción           | Personal                   | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Volar\|Volar]]                                                     | Transmutación | 1 acción           | Toque                      | Concentración, hasta 10 minutos |
 
 { .block-language-dataview}
 

@@ -17,7 +17,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por nivel/Hechizos - Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por nivel/Hechizos - Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por nivel/Hechizos - Nivel 2\|Nivel 2]]
-> - Nivel 3 (pendiente)
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por nivel/Hechizos - Nivel 3\|Nivel 3]]
 > - Nivel 4 (pendiente)
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por nivel/Hechizos - Nivel 5\|Nivel 5]]
 > - Nivel 6 (pendiente)

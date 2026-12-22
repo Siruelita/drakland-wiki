@@ -15,6 +15,7 @@
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Trucos\|Trucos]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Nivel 1\|Nivel 1]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Nivel 2\|Nivel 2]]
+> - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Nivel 3\|Nivel 3]]
 > - [[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Nivel 5\|Nivel 5]]
 
 *Quedan pendientes de carga los niveles 3, 4, 6, 7, 8 y 9.*
@@ -113,6 +114,37 @@
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Sentido de las bestias\|Sentido de las bestias]]             | Adivinación   | 1 acción           | Toque                       | Concentración, hasta 1 hora     |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Viento protector\|Viento protector]]                         | Evocación     | 1 acción           | Personal (radio de 10 pies) | Concentración, hasta 10 minutos |
 | [[06 - Reglas/05 - Hechizos/03 - Nivel 2/Vision en la oscuridad\|Visión en la oscuridad]]             | Transmutación | 1 acción           | Toque                       | 8 horas                         |
+
+{ .block-language-dataview}
+
+[[06 - Reglas/05 - Hechizos/00 - Índices/Por clase/Hechizos - Druida#Druida\|↑ Volver arriba]]
+
+---
+
+## Nivel 3
+
+| Hechizo                                                                                            | Escuela       | Lanzamiento        | Alcance                     | Duración                        |
+| -------------------------------------------------------------------------------------------------- | ------------- | ------------------ | --------------------------- | ------------------------------- |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Arma elemental\|Arma elemental]]                       | Transmutación | 1 acción           | Toque                       | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Aura de vitalidad\|Aura de vitalidad]]                 | Evocación     | 1 acción           | Personal (radio de 30 pies) | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Caminar sobre el agua\|Caminar sobre el agua]]         | Transmutación | 1 acción           | 30 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Conjurar animales\|Conjurar animales]]                 | Conjuración   | 1 acción           | 60 pies                     | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Crecimiento vegetal\|Crecimiento vegetal]]             | Transmutación | 1 acción u 8 horas | 150 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Disipar magia\|Disipar magia]]                         | Abjuración    | 1 acción           | 120 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Erupcion terrestre\|Erupción terrestre]]               | Transmutación | 1 acción           | 120 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fingir muerte\|Fingir muerte]]                         | Nigromancia   | 1 acción           | Toque                       | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Flechas llameantes\|Flechas llameantes]]               | Transmutación | 1 acción           | Toque                       | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Fundirse con la piedra\|Fundirse con la piedra]]       | Transmutación | 1 acción           | Toque                       | 8 horas                         |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Hablar con las plantas\|Hablar con las plantas]]       | Transmutación | 1 acción           | Personal (radio de 30 pies) | 10 minutos                      |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Invocar feerico\|Invocar feérico]]                     | Conjuración   | 1 acción           | 90 pies                     | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/llamar al relampago\|Llamar al relámpago]]             | Conjuración   | 1 acción           | 120 pies                    | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Luz del dia\|Luz del día]]                             | Evocación     | 1 acción           | 60 pies                     | 1 hora                          |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Muro de agua\|Muro de agua]]                           | Evocación     | 1 acción           | 60 pies                     | Concentración, hasta 10 minutos |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Muro de viento\|Muro de viento]]                       | Evocación     | 1 acción           | 120 pies                    | Concentración, hasta 1 minuto   |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Ola de marea\|Ola de marea]]                           | Conjuración   | 1 acción           | 120 pies                    | Instantánea                     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Proteccion contra energia\|Protección contra energía]] | Abjuración    | 1 acción           | Toque                       | Concentración, hasta 1 hora     |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Respirar bajo el agua\|Respirar bajo el agua]]         | Transmutación | 1 acción           | 30 pies                     | 24 horas                        |
+| [[06 - Reglas/05 - Hechizos/04 - Nivel 3/Tormenta de aguanieve\|Tormenta de aguanieve]]         | Conjuración   | 1 acción           | 150 pies                    | Concentración, hasta 1 minuto   |
 
 { .block-language-dataview}
 
