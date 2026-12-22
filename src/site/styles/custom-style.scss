@@ -684,7 +684,8 @@ table td {
 
 /* El fondo de los personajes cubre la ventana sin ampliar la columna de lectura. */
 html:has(body > main.ficha-personaje) {
-    min-height: 100%;
+    height: auto;
+    min-height: 100vh;
 
     body,
     body > main.content.ficha-personaje {
