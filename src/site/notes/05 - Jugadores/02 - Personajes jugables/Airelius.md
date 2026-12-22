@@ -3,7 +3,7 @@
 ---
 
 
-![[Airelius.jpeg]]
+![Airelius.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/Airelius.jpeg)
 
 # Airelius
 *el amor de un padre el viento no se lo puede llevar*

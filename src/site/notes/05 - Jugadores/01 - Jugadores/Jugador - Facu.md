@@ -13,7 +13,7 @@
 
 | Personaje                                                         | Raza        | Clase                                 | Nivel | Ubicación   | Estado |
 | ----------------------------------------------------------------- | ----------- | ------------------------------------- | ----- | ----------- | ------ |
-| [[05 - Jugadores/02 - Personajes jugables/Spirar\|Spirar]]     | Giff        | <ul><li>Bardo</li><li>Brujo</li></ul> | 7     | Sylvania    | Vivo   |
+| [[05 - Jugadores/02 - Personajes jugables/Spirar\|Spirar]]     | Giff        | <ul><li>Bardo</li><li>Brujo</li></ul> | 11    | Sylvania    | Vivo   |
 | [[05 - Jugadores/02 - Personajes jugables/Airelius\|Airelius]] | Genasi-aire | <ul><li>Brujo</li></ul>               | 5     | Desconocido | Muerto |
 
 { .block-language-dataview}

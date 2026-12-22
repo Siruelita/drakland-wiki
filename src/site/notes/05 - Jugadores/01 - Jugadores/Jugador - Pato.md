@@ -13,7 +13,7 @@
 
 | Personaje                                                   | Raza  | Clase                     | Nivel | Ubicación | Estado |
 | ----------------------------------------------------------- | ----- | ------------------------- | ----- | --------- | ------ |
-| [[05 - Jugadores/02 - Personajes jugables/Ulger\|Ulger]] | ulger | <ul><li>Paladin</li></ul> | 7     | Sylvania  | vivo   |
+| [[05 - Jugadores/02 - Personajes jugables/Ulger\|Ulger]] | ulger | <ul><li>Paladin</li></ul> | 11    | Sylvania  | vivo   |
 
 { .block-language-dataview}
 

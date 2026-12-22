@@ -3,7 +3,7 @@
 ---
 
 
-![[Marley y yo.png]]
+![Marley y yo.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/04%20-%20Criaturas/Marley%20y%20yo.png)
 
 # Marley y Yo
 

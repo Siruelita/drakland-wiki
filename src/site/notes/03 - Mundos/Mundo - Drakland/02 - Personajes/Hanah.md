@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/hanah/","contentClasses":"ficha-personaje faccion-fuego","dg-note-properties":{"tipo":"personaje","aliases":["Hannah"],"categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"24","genero":"Femenino","ocupacion":"Recepcionista","facciones":["Reino del Fuego"],"ubicacion":"Isla Drak","estado":"Vivo","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-fuego"]}}
 ---
 
-![[Hannah.png]]
+![Hannah.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/NPCs/Hannah.png)
 # Hannah
 
 

@@ -3,7 +3,7 @@
 ---
 
 
-![[Rengaka.png]]
+![Rengaka.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/03%20-%20Dioses/Rengaka.png)
 
 # Rengaka
 

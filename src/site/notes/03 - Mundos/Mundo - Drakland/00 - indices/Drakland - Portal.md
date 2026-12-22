@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/00-indices/drakland-portal/","contentClasses":"portada-mundo portal-drakland","dg-note-properties":{"tipo":"mundo","nombre_mundo":"Drakland","estado":"En Guerra","visible_jugadores":true,"cssclasses":["portada-mundo","portal-drakland"]}}
 ---
 
-![[Portada Drakland.jpg]]
+![Portada Drakland.jpg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/01%20-%20Portadas%20y%20logos/Portada%20Drakland.jpg)
 
 # 🌍 Drakland
 

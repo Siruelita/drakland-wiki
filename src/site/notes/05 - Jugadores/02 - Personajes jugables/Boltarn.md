@@ -3,9 +3,9 @@
 ---
 
 >[!portrait-gallery]
->![[Boltarg.png]]
-![[boltarn armadura.jpeg]]
-![[Boltarn humano.jpeg]]
+>![Boltarg.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/Boltarg.png)
+![boltarn armadura.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/boltarn%20armadura.jpeg)
+![Boltarn humano.jpeg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/PCs/Boltarn%20humano.jpeg)
 
 
 

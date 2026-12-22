@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/brigid/","contentClasses":"ficha-personaje faccion-resistencia","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Humano","edad":"29","genero":"Femenino","ocupacion":"Maestra carpintera de ribera","facciones":["Resistencia de Rodam"],"ubicacion":"Valebruma","estado":"Vivo","origen":"Rodam","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-resistencia"]}}
 ---
 
-![[Brigid.png]]
+![Brigid.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/NPCs/Brigid.png)
 # ⛵ Brigid
 
 *Constructora de barcos de Valebruma.*

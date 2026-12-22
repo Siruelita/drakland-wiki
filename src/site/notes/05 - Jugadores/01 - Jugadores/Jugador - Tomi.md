@@ -13,7 +13,7 @@
 
 | Personaje                                                   | Raza      | Clase                                      | Nivel | Ubicación | Estado |
 | ----------------------------------------------------------- | --------- | ------------------------------------------ | ----- | --------- | ------ |
-| [[05 - Jugadores/02 - Personajes jugables/Waldo\|Waldo]] | Thri-keen | <ul><li>Monje</li><li>Explorador</li></ul> | 7     | Sylvania  | Vivo   |
+| [[05 - Jugadores/02 - Personajes jugables/Waldo\|Waldo]] | Thri-keen | <ul><li>Monje</li><li>Explorador</li></ul> | 11    | Sylvania  | Vivo   |
 
 { .block-language-dataview}
 

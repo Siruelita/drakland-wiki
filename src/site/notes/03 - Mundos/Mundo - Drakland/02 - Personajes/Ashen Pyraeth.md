@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/ashen-pyraeth/","contentClasses":"ficha-personaje faccion-fuego","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"25","genero":"Masculino","ocupacion":"Principe","facciones":["Reino del Fuego"],"ubicacion":"Isla Drak","estado":"Vivo","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-fuego"]}}
 ---
 
-![[Ashen Pryaeth.png]]
+![Ashen Pryaeth.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/NPCs/Ashen%20Pryaeth.png)
 # Ashen Pyraeth
 
 *Príncipe*

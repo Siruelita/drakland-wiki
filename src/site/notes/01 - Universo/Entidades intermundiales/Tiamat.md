@@ -4,7 +4,7 @@
 
 
 
-![[Tiamat.jpg]]
+![Tiamat.jpg](/img/user/01%20-%20Universo/Recursos/03%20-%20Dioses/Tiamat.jpg)
 
 # Tiamat
 

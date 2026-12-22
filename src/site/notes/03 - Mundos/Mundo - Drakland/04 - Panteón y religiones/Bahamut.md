@@ -4,8 +4,8 @@
 
 
 > [!portrait-gallery]
-> ![[bahamut.jpg]]
-> ![[Bahamut humano.png]]
+> ![bahamut.jpg](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/03%20-%20Dioses/bahamut.jpg)
+> ![Bahamut humano.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/03%20-%20Dioses/Bahamut%20humano.png)
 
 # Bahamut
 

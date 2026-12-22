@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/03-mundos/mundo-drakland/02-personajes/john-brown/","contentClasses":"ficha-personaje faccion-tiamat","dg-note-properties":{"tipo":"personaje","categoria":"NPC","mundo":"Drakland","raza":"Elfo colorado","edad":"Desconocido","genero":"Masculino","ocupacion":"Mago","facciones":["Seguidores de Tiamat"],"ubicacion":"Valebruma","estado":"Muerto","origen":"Isla Drak","visible_jugadores":true,"cssclasses":["ficha-personaje","faccion-tiamat"]}}
 ---
 
-![[John Brown.png]]
+![John Brown.png](/img/user/03%20-%20Mundos/Mundo%20-%20Drakland/10%20-%20Recursos/02%20-%20Personajes/NPCs/John%20Brown.png)
 # 🐉 John Brown
 
 *Poderoso mago de la Isla Drak.*
