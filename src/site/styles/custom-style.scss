@@ -682,7 +682,18 @@ table td {
    8. FICHAS DE PERSONAJES
    ========================================================= */
 
-.ficha-personaje {
+/* El fondo de los personajes cubre la ventana sin ampliar la columna de lectura. */
+html:has(body > main.ficha-personaje) {
+    min-height: 100%;
+
+    body,
+    body > main.content.ficha-personaje {
+        background: transparent !important;
+    }
+}
+
+.ficha-personaje,
+html:has(body > main.ficha-personaje) {
     background:
         linear-gradient(
             180deg,
@@ -1007,7 +1018,8 @@ table td {
 
 /* VENENO */
 
-.faccion-veneno {
+.faccion-veneno,
+html:has(body > main.ficha-personaje.faccion-veneno) {
     background:
         linear-gradient(
             180deg,
@@ -1028,7 +1040,8 @@ table td {
 
 /* RODAM */
 
-.faccion-rodam {
+.faccion-rodam,
+html:has(body > main.ficha-personaje.faccion-rodam) {
     background:
         linear-gradient(
             180deg,
@@ -1128,7 +1141,8 @@ table td {
    12. RESISTENCIA DE RODAM
    ========================================================= */
 
-.faccion-resistencia {
+.faccion-resistencia,
+html:has(body > main.ficha-personaje.faccion-resistencia) {
     background:
         linear-gradient(
             180deg,
@@ -1784,7 +1798,8 @@ li:nth-child(7) a {
 .ficha-dios.faccion-fuego,
 body.faccion-fuego,
 .content.faccion-fuego,
-article.faccion-fuego {
+article.faccion-fuego,
+html:has(body > main.ficha-personaje.faccion-fuego) {
     background:
         linear-gradient(
             180deg,
@@ -1820,7 +1835,8 @@ body.faccion-fuego .callout-title {
 .ficha-dios.faccion-agua,
 body.faccion-agua,
 .content.faccion-agua,
-article.faccion-agua {
+article.faccion-agua,
+html:has(body > main.ficha-personaje.faccion-agua) {
     background:
         linear-gradient(
             180deg,
@@ -1855,7 +1871,8 @@ body.faccion-agua .callout-title {
 .ficha-dios.faccion-viento,
 body.faccion-viento,
 .content.faccion-viento,
-article.faccion-viento {
+article.faccion-viento,
+html:has(body > main.ficha-personaje.faccion-viento) {
     background:
         linear-gradient(
             180deg,
@@ -1889,7 +1906,8 @@ body.faccion-viento .callout-title {
 .ficha-dios.faccion-tierra,
 body.faccion-tierra,
 .content.faccion-tierra,
-article.faccion-tierra {
+article.faccion-tierra,
+html:has(body > main.ficha-personaje.faccion-tierra) {
     background:
         linear-gradient(
             180deg,
@@ -1923,7 +1941,8 @@ body.faccion-tierra .callout-title {
 .ficha-dios.faccion-luz,
 body.faccion-luz,
 .content.faccion-luz,
-article.faccion-luz {
+article.faccion-luz,
+html:has(body > main.ficha-personaje.faccion-luz) {
     background:
         linear-gradient(
             180deg,
@@ -1957,7 +1976,8 @@ body.faccion-luz .callout-title {
 .ficha-dios.faccion-oscuridad,
 body.faccion-oscuridad,
 .content.faccion-oscuridad,
-article.faccion-oscuridad {
+article.faccion-oscuridad,
+html:has(body > main.ficha-personaje.faccion-oscuridad) {
     background:
         linear-gradient(
             180deg,
@@ -2025,7 +2045,8 @@ body.faccion-noctis .callout-title {
 .ficha-dios.faccion-tiamat,
 body.faccion-tiamat,
 .content.faccion-tiamat,
-article.faccion-tiamat {
+article.faccion-tiamat,
+html:has(body > main.ficha-personaje.faccion-tiamat) {
     background:
         linear-gradient(
             135deg,
@@ -2417,7 +2438,8 @@ body.ficha-dios
 .ficha-personaje.faccion-noctis,
 .faccion-noctis.ficha-personaje,
 body.ficha-personaje.faccion-noctis,
-body.faccion-noctis {
+body.faccion-noctis,
+html:has(body > main.ficha-personaje.faccion-noctis) {
     background:
         linear-gradient(
             180deg,
